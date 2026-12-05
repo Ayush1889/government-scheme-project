@@ -7,3 +7,6 @@ Pillow
 PyMuPDF
 python-dotenv
 langgraph
+llama-index-core
+llama-index-embeddings-huggingface
+llama-index-vector-stores-postgres
