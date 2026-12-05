@@ -75,7 +75,7 @@ def create_vector_store():
     return PGVectorStore.from_params(
         database=os.environ["POSTGRES_DB"],
         host=os.environ["POSTGRES_HOST"],
-        port=int(os.getenv("POSTGRES_PORT", "5433")),
+        port=int(os.getenv("POSTGRES_PORT", "5432")),
         user=os.environ["POSTGRES_USER"],
         password=os.environ["POSTGRES_PASSWORD"],
         table_name=TABLE_NAME,
