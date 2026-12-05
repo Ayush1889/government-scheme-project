@@ -6,3 +6,4 @@ pytesseract
 Pillow
 PyMuPDF
 python-dotenv
+langgraph
