@@ -1,0 +1,8 @@
+streamlit
+google-genai
+pandas
+scikit-learn
+pytesseract
+Pillow
+PyMuPDF
+python-dotenv
