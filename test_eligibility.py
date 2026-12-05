@@ -47,5 +47,5 @@ for reason in result["reasons"]:
 
 print("\nInformation to verify:")
 
-for warning in result["warnings"]:
-    print("-", warning)
+for item in result["information_needed"]:
+    print("-", item)
