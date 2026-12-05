@@ -16,7 +16,7 @@ The application combines **Google Gemini, LangGraph, rule-based eligibility chec
 - **OCR-Based Document Processing:** Extracts information from uploaded documents using OCR.
 - **Application Guidance:** Provides information about required documents, application steps, and official links.
 - **Multi-Agent Workflow:** Uses LangGraph to coordinate scheme discovery, eligibility checking, and application guidance.
-- **Vector Search:** Uses pgvector for semantic scheme retrieval.
+- **Vector Search:** Uses Hugging Face embeddings and pgvector for semantic scheme retrieval.
 - **Streamlit Interface:** Provides an interactive web interface.
 
 ## 🐳 Docker Database Commands
